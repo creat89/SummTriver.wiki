@@ -1,3 +1,5 @@
+Welcome to the SummTriver wiki!
+
 We are improving the Wiki to make it easier to find the information that you need to know about SummTriver.
 
 Currently there are the following entries:
