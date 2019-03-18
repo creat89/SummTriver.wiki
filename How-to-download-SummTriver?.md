@@ -1,4 +1,4 @@
-There are two ways to download SummTriver using either GitHub or Docker. In the next subsection we explain more about both methods.
+There are two ways to download SummTriver using either GitHub or Docker. In the following subsections we explain more about both methods.
 
 # GitHub
 
