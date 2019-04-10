@@ -19,7 +19,7 @@ You might need to install the following Perl dependencies:
 
 # Docker
 
-If installing Perl in your computer is difficult or you just want to use SummTriver without installing Perl and its dependencies, Docker is your best option. Docker allow us to create and ship a runnable version of SummTriver with everything installed and ready to use.
+If installing Perl in your computer is difficult or you just want to use SummTriver without installing Perl and its dependencies, Docker is your best option. Docker allow us creating and shipping a runnable version of SummTriver with everything installed and ready to use.
 
 To use this version first you need to install [Docker](https://hub.docker.com/search/?type=edition&offering=community). Then, on the command line you need to type:
 
