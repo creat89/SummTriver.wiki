@@ -1,4 +1,4 @@
-Running SummTriver will depend which version was downloaded. However, in all the cases, in order to run SummTriver it is necessary to create a configuration xml file, such as the one included in the Example folder.
+Running SummTriver will depend of which version was downloaded. However, in all the cases, in order to run SummTriver it is necessary to create a configuration xml file, such as the one included in the Example folder.
 
 # GitHub
 
