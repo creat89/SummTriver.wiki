@@ -27,4 +27,4 @@ To use this version first you need to install [Docker](https://hub.docker.com/se
 docker pull creat89/summtriver
 ```
 
-It should be indicated that the Docker version (~300MB) is larger than the GitHub version (~500KB). The reason is that the Docker container has a small Linux with Perl and its dependencies. As well, there are some constrains that Docker might need in order to run.
+It should be indicated that the Docker version (~200MB) is larger than the GitHub version (~500KB). The reason is that the Docker container has a small Linux with Perl and its dependencies. As well, there are some constrains that Docker might need in order to run.
